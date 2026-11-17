@@ -1,0 +1,16 @@
+# Whitelist: ignore everything in the project root, then allow only what belongs to the project.
+# Never commit the data (course terms: "do not re-share, re-upload or publish the data"),
+# course material, credentials or local environments.
+/*
+
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/notebooks/
+!/src/
+!/.vscode/
+
+# inside allowed folders
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
