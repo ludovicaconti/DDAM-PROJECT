@@ -48,8 +48,8 @@ In each notebook, `DATASET = "starter"` or `"full"` selects the data.
 | notebook | content | status |
 |---|---|---|
 | `notebooks/01_data_understanding.ipynb` | dataset description, project questions, exploratory analysis, list of observed issues | done (starter) |
-| `notebooks/02_data_preparation.ipynb` | quality assessment and cleaning | in progress (starter) |
-| `notebooks/03_feature_engineering.ipynb` | preprocessing and feature engineering | in progress (starter) |
+| `notebooks/02_data_preparation.ipynb` | quality assessment and cleaning | done (starter) |
+| `notebooks/03_feature_engineering.ipynb` | preprocessing and feature engineering | done (starter) |
 | `notebooks/04_analysis.ipynb` | analytical questions A1–A3 | to do |
 | `notebooks/05_learning.ipynb` | clustering (M1) and classification (M2) | to do |
 
